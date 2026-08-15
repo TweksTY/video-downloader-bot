@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.db
+app.log
+response.html
+cookies.txt
+cookies_new.txt
+videos/
+slides/
+.pytest_cache/
+.DS_Store
